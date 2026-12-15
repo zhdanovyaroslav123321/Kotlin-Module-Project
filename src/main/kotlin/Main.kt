@@ -1,3 +1,5 @@
 fun main(args: Array<String>) {
-    println("Hello World!")
+    val stem = Archive(null)
+    val handler = InputHandler(stem)
+    handler.Start()
 }
